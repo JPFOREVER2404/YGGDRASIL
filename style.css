@@ -1,0 +1,55 @@
+*{box-sizing:border-box}
+:root{--ink:#f4efe8;--muted:#b9b0a5;--gold:#c8a979;--line:rgba(231,211,177,.22);--panel:rgba(11,12,15,.76)}
+html,body{margin:0;min-height:100%;background:#090a0d;color:var(--ink);font-family:"DM Sans",sans-serif}
+body{min-height:100vh;overflow-x:hidden}
+.photo-bg{position:fixed;inset:0;z-index:0;background:#111 url("assets/hands.webp") center 48%/cover no-repeat;filter:saturate(.72);transform:scale(1.025)}
+.shade{position:fixed;inset:0;z-index:0;background:linear-gradient(115deg,rgba(5,7,10,.88),rgba(8,9,12,.69) 48%,rgba(8,8,10,.86)),linear-gradient(0deg,rgba(5,6,8,.72),transparent 60%)}
+#particles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.screen{position:relative;z-index:3;min-height:100vh}
+.hidden{display:none!important}
+.vault-screen{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:46px 20px 24px;text-align:center}
+.eyebrow,.overline,.section-kicker,.bottom-note,.vault-top,.time-unit span,.counter-foot,footer,.text-link{letter-spacing:.19em;font-size:9px;font-weight:600}
+.eyebrow{color:var(--gold);margin-bottom:25px}
+.vault-emblem{width:64px;height:64px;border:1px solid rgba(211,181,133,.6);border-radius:50%;display:grid;place-items:center;box-shadow:0 0 45px rgba(191,151,88,.13);margin-bottom:22px}
+.vault-emblem span{font:34px Georgia;color:#d9bd91}
+.overline{color:#c9b99f;margin:0 0 12px}
+h1,h2{font-family:"Cormorant Garamond",serif;font-weight:400;letter-spacing:-.035em}
+h1{font-size:clamp(48px,10vw,82px);line-height:.9;margin:0}
+h1 i,h2 i{color:#d7bd94;font-weight:400}
+.intro,.page-copy{color:#c2bbb2;font-size:13px;line-height:1.8;font-weight:300}
+.intro{max-width:300px;margin:20px auto 28px}
+.vault-card{width:min(100%,360px);padding:24px 23px 20px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(25,25,25,.83),rgba(7,8,10,.84));backdrop-filter:blur(18px);box-shadow:0 25px 80px #0008;text-align:left}
+.vault-top{display:flex;align-items:center;justify-content:space-between;color:#d2b98e;font-size:8px;margin-bottom:23px}
+.lock-dot{width:4px;height:4px;background:var(--gold);border-radius:50%;box-shadow:0 0 8px var(--gold)}
+label{display:block;color:#c8c0b6;font-size:11px;margin:14px 0 8px}
+select,input{width:100%;height:45px;border:1px solid rgba(220,204,177,.22);background:rgba(0,0,0,.32);color:#f4efe8;padding:0 13px;border-radius:2px;font:12px "DM Sans",sans-serif;outline:none}
+select option{background:#171717}.password-row{display:flex;position:relative}.password-row input{padding-right:48px}.eye-btn{position:absolute;right:4px;top:4px;width:38px;height:37px;border:0;background:transparent;color:#cbb58e}
+.primary-btn{width:100%;height:47px;margin-top:19px;background:linear-gradient(110deg,#d7c09b,#9e8053);border:0;color:#17130e;font-size:9px;font-weight:700;letter-spacing:.16em;cursor:pointer}
+.primary-btn span{font-size:15px;margin-left:12px}.message{font-size:10px;color:#b6aa98;text-align:center;min-height:14px;margin:14px 0 0}.bottom-note{color:#988d7e;margin-top:30px;font-size:8px}
+.site-header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,5vw,70px);border-bottom:1px solid rgba(255,255,255,.1);background:rgba(5,6,8,.38);backdrop-filter:blur(15px)}
+.wordmark{font:24px "Cormorant Garamond",serif;color:#f4eee5;text-decoration:none}.wordmark span{color:var(--gold);font-size:20px}
+nav{display:flex;gap:24px}.nav-btn,.music-btn{border:0;background:transparent;color:#bcb4aa;font:600 9px "DM Sans",sans-serif;letter-spacing:.14em;padding:10px 0;cursor:pointer}.nav-btn.active{color:#e0c69b;border-bottom:1px solid #c8a979}
+.music-btn{display:flex;align-items:center;gap:8px;color:#d7c5a5}.music-icon{font-size:18px}
+.page{min-height:calc(100vh - 125px);padding:65px 20px 50px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.section-kicker{color:#d0b78e;font-size:8px}
+h2{font-size:clamp(44px,8vw,76px);line-height:.94;margin:18px 0 10px}
+.page-copy{max-width:390px;margin:0 auto 30px}
+.counter-panel{width:min(100%,760px);border:1px solid var(--line);background:linear-gradient(140deg,rgba(18,19,21,.78),rgba(8,9,11,.8));backdrop-filter:blur(16px);padding:clamp(20px,4vw,38px);box-shadow:0 25px 80px #0005}
+.counter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 12px}
+.time-unit{display:flex;flex-direction:column;gap:8px;min-width:0}
+.time-unit strong{font:clamp(30px,6vw,54px) "Cormorant Garamond",serif;color:#f0e7d9;font-weight:500;font-variant-numeric:tabular-nums}
+.time-unit span{color:#b9a98e;font-size:8px}
+.time-unit.millis strong{color:#d2b47e}
+.counter-foot{margin-top:32px;color:#b6aa98;font-size:8px}.live-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#9cb58d;box-shadow:0 0 10px #9cb58d;margin-right:8px}
+.quote-line{font:italic 22px/1.45 "Cormorant Garamond",serif;color:#e2d7c8;margin:38px 0 25px}.quote-line span{color:#c9a977;font-size:34px}
+.text-link{border:0;border-bottom:1px solid rgba(211,185,143,.45);padding:12px 0;background:transparent;color:#d9c5a3;cursor:pointer;font-size:8px}.text-link span{font-size:14px;margin-left:12px}
+.tree-page{padding-top:36px}.tree-heading h2{font-size:clamp(55px,10vw,92px);letter-spacing:.02em;margin:8px 0 0}.tree-heading .page-copy{margin-bottom:12px}
+.tree-stage{position:relative;width:min(100%,680px);height:min(57vh,510px);min-height:330px;overflow:hidden;border:1px solid rgba(207,174,119,.25);background:radial-gradient(ellipse at 50% 62%,rgba(126,89,42,.28),rgba(4,5,7,.86) 68%);box-shadow:0 22px 80px #0008}
+#treeCanvas{width:100%;height:100%;display:block}
+.tree-name{position:absolute;left:0;right:0;top:72%;font:clamp(18px,4vw,30px) "Cormorant Garamond",serif;letter-spacing:.2em;color:#f1d6a4;text-shadow:0 0 22px #d1a65c88}
+.tree-name span{color:#d8b477;letter-spacing:0}
+.tree-caption{position:absolute;left:0;right:0;bottom:15px;color:#bca47f;font-size:7px;letter-spacing:.23em}
+.tree-note{font:italic 19px "Cormorant Garamond",serif;color:#d0c2ae;max-width:440px;line-height:1.5;margin:20px auto}
+footer{text-align:center;color:#a99c88;padding:18px 10px 25px;font-size:8px}footer span{color:#c9a979;margin:0 7px}
+@media(max-width:520px){.site-header{height:66px;padding:0 15px}.wordmark{font-size:20px}nav{gap:13px}.nav-btn,.music-btn{font-size:7px;letter-spacing:.1em}.music-btn{gap:4px}.music-icon{font-size:15px}.page{padding-top:52px}.counter-grid{gap:24px 6px}.time-unit span{font-size:7px}.counter-panel{padding:22px 12px}.tree-page{padding-top:34px}.tree-stage{height:53vh;min-height:310px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

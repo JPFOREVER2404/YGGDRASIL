@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <title>Prashant ♡ Jyoti — A Lifetime Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="photo-bg"></div>
+  <div class="shade"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <main id="vaultScreen" class="screen vault-screen">
+    <div class="eyebrow">A PRIVATE LITTLE UNIVERSE</div>
+    <div class="vault-emblem"><span>♡</span></div>
+    <p class="overline">SOME STORIES ARE WORTH KEEPING</p>
+    <h1>Welcome to<br><i>our forever.</i></h1>
+    <p class="intro">A little place made of memories, time and everything still ahead.</p>
+    <section class="vault-card">
+      <div class="vault-top"><span class="lock-dot"></span><span>THE MEMORY VAULT</span><span class="lock-dot"></span></div>
+      <label for="person">Choose your key</label>
+      <select id="person">
+        <option value="prashant">Prashant</option>
+        <option value="jyoti">Jyoti</option>
+      </select>
+      <label for="passcode">Enter your private password</label>
+      <div class="password-row">
+        <input id="passcode" type="password" placeholder="Enter password" autocomplete="off">
+        <button id="togglePass" class="eye-btn" type="button" aria-label="Show password">◉</button>
+      </div>
+      <button id="unlockBtn" class="primary-btn" type="button">UNLOCK OUR STORY <span>↗</span></button>
+      <p id="vaultMessage" class="message" aria-live="polite">Two keys. One shared story.</p>
+    </section>
+    <div class="bottom-note">MADE WITH CARE · EST. 24 APR 2026</div>
+  </main>
+
+  <main id="mainScreen" class="screen main-screen hidden">
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Home">P <span>♡</span> J</a>
+      <nav>
+        <button class="nav-btn active" data-page="counterPage">THE TIME</button>
+        <button class="nav-btn" data-page="treePage">THE TREE</button>
+      </nav>
+      <button id="musicBtn" class="music-btn" type="button"><span class="music-icon">♫</span><span id="musicLabel">MUSIC OFF</span></button>
+    </header>
+
+    <section id="counterPage" class="page counter-page">
+      <div class="section-kicker">24 APRIL 2026 · 01:33 AM</div>
+      <h2>Every second,<br><i>still choosing us.</i></h2>
+      <p class="page-copy">The time we've shared, counted in every little piece of forever.</p>
+      <div class="counter-panel">
+        <div class="counter-grid">
+          <div class="time-unit"><strong id="years">0</strong><span>YEARS</span></div>
+          <div class="time-unit"><strong id="months">0</strong><span>MONTHS</span></div>
+          <div class="time-unit"><strong id="weeks">0</strong><span>WEEKS</span></div>
+          <div class="time-unit"><strong id="days">0</strong><span>DAYS</span></div>
+          <div class="time-unit"><strong id="hours">00</strong><span>HOURS</span></div>
+          <div class="time-unit"><strong id="minutes">00</strong><span>MINUTES</span></div>
+          <div class="time-unit"><strong id="seconds">00</strong><span>SECONDS</span></div>
+          <div class="time-unit millis"><strong id="millis">000</strong><span>MILLISECONDS</span></div>
+        </div>
+        <div class="counter-foot"><span class="live-dot"></span> LIVE · AND STILL GOING</div>
+      </div>
+      <div class="quote-line"><span>“</span>Not a countdown to an ending.<br>A count of everything we've lived.</div>
+      <button class="text-link" data-goto="treePage">DISCOVER OUR ETERNAL TREE <span>↗</span></button>
+    </section>
+
+    <section id="treePage" class="page tree-page hidden">
+      <div class="tree-heading">
+        <div class="section-kicker">ROOTED IN TIME · GROWING WITHOUT END</div>
+        <h2>Yggdrasil</h2>
+        <p class="page-copy">Two names. One tree. An endless story.</p>
+      </div>
+      <div class="tree-stage">
+        <canvas id="treeCanvas" aria-label="An illuminated branching tree"></canvas>
+        <div class="tree-name">PRASHANT <span>♡</span> JYOTI</div>
+        <div class="tree-caption">ROOTED TOGETHER · FOREVER IN BLOOM</div>
+      </div>
+      <p class="tree-note">A living symbol of connection — its roots reach deep, its branches keep reaching.</p>
+      <button class="text-link" data-goto="counterPage">RETURN TO OUR TIME <span>↗</span></button>
+    </section>
+    <footer>PRASHANT ♡ JYOTI <span>·</span> A LIFETIME EXPERIENCE</footer>
+  </main>
+
+  <audio id="backgroundMusic" src="assets/music.mp3" loop preload="none"></audio>
+  <audio id="soundEffect" src="assets/unlock.mp3" preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
