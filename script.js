@@ -2,8 +2,8 @@
 // Important: GitHub Pages is static hosting. These are a convenience gate,
 // not secure authentication. Anyone who can inspect this file can find them.
 const ACCESS_CODES = {
-  prashant: "CHANGE-PRASHANT-PASSWORD",
-  jyoti: "CHANGE-JYOTI-PASSWORD"
+  prashant: "iloveyoujyotiNOOR",
+  jyoti: "iloveyouprashantPRATYAKSH"
 };
 
 // Start date and time: 24 April 2026, 5:45 PM India time (UTC+05:30).
