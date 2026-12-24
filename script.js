@@ -7,8 +7,8 @@
 // Set your own NEW passwords here.
 // Remember: passwords in public JavaScript are not secure.
 const ACCESS_CODES = {
-  prashant: "jyoti",
-  jyoti: "prashant"
+  prashant: "iloveyoupratyakshkimummaJYOTI",
+  jyoti: "iloveyounoorkepapaPRASHANT"
 };
 
 // Relationship start: 24 April 2026, 1:33 AM IST
